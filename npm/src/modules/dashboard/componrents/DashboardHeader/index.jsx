@@ -1,19 +1,20 @@
 import React from "react";
 import Button from "../../../../ui/Button";
+import styles from "./DashboardHeader.module.css";
 
 const DashboardHeader = () => {
   return (
-    <div className="flex items-center justify-between mb-8">
-      <div className="flex items-center gap-4">
+    <div className={styles.header}>
+      <div className={styles.leftSection}>
         <Button variant="primary">
           <span>📌</span> Pin
         </Button>
       </div>
 
-      <div className="flex items-center gap-4">
-        <button className="p-2 rounded-lg hover:bg-gray-100 transition-colors">
+      <div className={styles.rightSection}>
+        <button className={styles.iconButton}>
           <svg
-            className="w-5 h-5 text-gray-600"
+            className={styles.icon}
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -26,9 +27,9 @@ const DashboardHeader = () => {
             />
           </svg>
         </button>
-        <button className="p-2 rounded-lg hover:bg-gray-100 transition-colors">
+        <button className={styles.iconButton}>
           <svg
-            className="w-5 h-5 text-gray-600"
+            className={styles.icon}
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"

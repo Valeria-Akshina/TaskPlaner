@@ -1,0 +1,30 @@
+.button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.default {
+  background-color: white;
+  color: var(--gray-700);
+}
+
+.default:hover {
+  background-color: var(--gray-50);
+}
+
+.primary {
+  background-color: var(--purple-500);
+  color: white;
+}
+
+.primary:hover {
+  background-color: var(--purple-600);
+}

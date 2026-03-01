@@ -1,0 +1,41 @@
+.card {
+  background: linear-gradient(145deg, #ffffff, #f3f4f6);
+  border-radius: 16px;
+  padding: 24px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 20px 20px 60px rgba(139, 92, 246, 0.1),
+    -20px -20px 60px rgba(255, 255, 255, 0.9),
+    inset 1px 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 25px 25px 75px rgba(139, 92, 246, 0.15),
+    -25px -25px 75px rgba(255, 255, 255, 0.9),
+    inset 1px 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 12px;
+}
+
+.content {
+  color: var(--gray-600);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dot {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  width: 12px;
+  height: 12px;
+  background-color: var(--purple-500);
+  border-radius: 50%;
+}

@@ -1,10 +1,11 @@
 import React from "react";
-import DashboardHeader from "../../modules/dashboard/componrents/DashboardHeader";
-import DashboardGrid from "../../modules/dashboard/componrents/DashboardGrid";
+import DashboardHeader from "../../modules/dashboard/components/DashboardHeader";
+import DashboardGrid from "../../modules/dashboard/components/DashboardGrid";
+import styles from "./Dashboard.module.css";
 
 const Dashboard = () => {
   return (
-    <div className="p-8">
+    <div className={styles.dashboard}>
       <DashboardHeader />
       <DashboardGrid />
     </div>
