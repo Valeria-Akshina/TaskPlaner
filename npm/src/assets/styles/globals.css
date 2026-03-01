@@ -1,0 +1,23 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@layer components {
+  .neumorphism {
+    background: linear-gradient(145deg, #ffffff, #f3f4f6);
+    box-shadow: 20px 20px 60px rgba(139, 92, 246, 0.1),
+      -20px -20px 60px rgba(255, 255, 255, 0.9),
+      inset 1px 1px 1px rgba(255, 255, 255, 0.6);
+  }
+
+  .neumorphism-hover {
+    transform: translateY(-4px);
+    box-shadow: 25px 25px 75px rgba(139, 92, 246, 0.15),
+      -25px -25px 75px rgba(255, 255, 255, 0.9),
+      inset 1px 1px 1px rgba(255, 255, 255, 0.6);
+  }
+
+  .purple-gradient {
+    background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+  }
+}
